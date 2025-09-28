@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://bv3p4vv7ll4hu"]
+
+[ext_resource type="Script" uid="uid://x6b7d4igujw" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+
+[node name="enemy" type="CharacterBody2D"]
+collision_mask = 0
+script = ExtResource("1_1f0kj")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+position = Vector2(1.10269e-06, -8.9407e-07)
+scale = Vector2(1, 1.2)

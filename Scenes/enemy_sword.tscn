@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://b5srbc7og4a21"]
+
+[ext_resource type="PackedScene" uid="uid://bv3p4vv7ll4hu" path="res://Scenes/enemy.tscn" id="1_43glt"]
+[ext_resource type="Texture2D" uid="uid://cvjnjx1o7n8or" path="res://Assets/kenney_tiny-dungeon/Tilemap/tilemap_packed.png" id="2_wgesw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wgesw"]
+size = Vector2(2, 11)
+
+[node name="enemySword" instance=ExtResource("1_43glt")]
+scale = Vector2(0.75, 0.75)
+
+[node name="Sprite2D" type="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_wgesw")
+region_enabled = true
+region_rect = Rect2(128, 128, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." index="1"]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_wgesw")
+
+[node name="VisibleOnScreenNotifier2D" parent="." index="2"]
+position = Vector2(-1.90735e-06, -2.66667)
+scale = Vector2(3.2, 3.6)

@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://1vehj3i4b5bu"]
+
+[ext_resource type="Script" uid="uid://bh0b6rmyntfam" path="res://Scenes/spawner.gd" id="1_2bop2"]
+[ext_resource type="PackedScene" uid="uid://caqy8s4w1vgut" path="res://Scenes/enemy_dagger.tscn" id="2_xhbpr"]
+[ext_resource type="PackedScene" uid="uid://b5srbc7og4a21" path="res://Scenes/enemy_sword.tscn" id="3_2ydn3"]
+
+[node name="Spawner" type="Node2D"]
+script = ExtResource("1_2bop2")
+spawnables = Array[PackedScene]([ExtResource("2_xhbpr"), ExtResource("3_2ydn3")])
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 1.5
